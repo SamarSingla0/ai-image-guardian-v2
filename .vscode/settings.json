@@ -1,0 +1,6 @@
+{
+  "code-runner.executorMap": {
+    "cpp": "cd $dir && \"C:\\msys64\\ucrt64\\bin\\g++.exe\" \"$fileName\" -std=c++17 -o \"$fileNameWithoutExt.exe\" && \"$dir$fileNameWithoutExt.exe\""
+  },
+  "code-runner.runInTerminal": true
+}
